@@ -1,7 +1,33 @@
-.venv/  
-*.safetensors  
-*.dll 
-deepfake-detector-backend/venv/ 
-deepfake-detector-backend/venv/  
-*.safetensors  
-*.dll 
+# Virtual Environment
+.venv/
+venv/
+deepfake-detector-backend/venv/
+
+# Large model files
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# System files
+*.dll
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Database
+*.db
+*.sqlite3
+
+# Environment variables (sensitive!)
+.env
+
+# Uploads folder (user data)
+uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
