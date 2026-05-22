@@ -1,0 +1,67 @@
+# VerifyAI Backend — Python dependencies
+# ──────────────────────────────────────────────────────────────────
+# Install:  pip install -r requirements.txt
+#
+# The ML packages (torch, transformers) add ~2 GB to the environment.
+# CPU-only torch is installed by default (smaller, no CUDA setup).
+# See the GPU section at the bottom if you have an NVIDIA GPU.
+# ──────────────────────────────────────────────────────────────────
+
+# ── Web framework ─────────────────────────────────────────────────
+flask==3.0.3
+flask-cors==4.0.1
+
+# ── Image I/O ─────────────────────────────────────────────────────
+# Pillow is used for:
+#   • Deep-validating uploaded files (detect disguised binaries)
+#   • Converting RGBA/Greyscale/Palette images to RGB before inference
+pillow==10.4.0
+
+# ── Environment config ────────────────────────────────────────────
+python-dotenv==1.0.1
+
+# ── ML: Hugging Face ecosystem ────────────────────────────────────
+#
+# transformers  — provides the pipeline() API used in model_helper.py
+# torch         — PyTorch backend (CPU-only build, ~800 MB)
+# torchvision   — image transforms used internally by the ViT pipeline
+#
+# IMPORTANT: torch is installed as CPU-only here.
+# If you have an NVIDIA GPU, see the GPU install note at the bottom.
+#
+transformers==4.41.2
+torch==2.3.1
+torchvision==0.18.1
+
+# ── Hugging Face Hub ──────────────────────────────────────────────
+# Used by transformers to download and cache model weights.
+# Model weights are stored in ~/.cache/huggingface/ after first download.
+huggingface-hub==0.23.4
+
+# ── Tokenizer fast backend (transformers dependency) ──────────────
+tokenizers==0.19.1
+
+# ── Safe tensor format for model weights ──────────────────────────
+# The ViT model weights are stored in safetensors format.
+safetensors==0.4.3
+
+# ── Numerics (pulled in by torch — pinned for reproducibility) ─────
+numpy==1.26.4
+
+
+# ══════════════════════════════════════════════════════════════════
+#  GPU INSTALL (NVIDIA CUDA 12.1)
+# ══════════════════════════════════════════════════════════════════
+#
+#  If you have an NVIDIA GPU, replace the torch + torchvision lines
+#  above with the CUDA build. Run this command manually (it uses a
+#  custom index URL that pip -r cannot express):
+#
+#    pip install torch==2.3.1+cu121 torchvision==0.18.1+cu121 \
+#        --index-url https://download.pytorch.org/whl/cu121
+#
+#  Then in model_helper.py change:
+#    device=-1    →    device=0
+#
+#  The model will load on the GPU and inference will be ~10× faster.
+# ══════════════════════════════════════════════════════════════════

@@ -1,0 +1,7 @@
+.venv/  
+*.safetensors  
+*.dll 
+deepfake-detector-backend/venv/ 
+deepfake-detector-backend/venv/  
+*.safetensors  
+*.dll 

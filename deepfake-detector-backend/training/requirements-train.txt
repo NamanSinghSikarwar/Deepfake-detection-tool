@@ -1,0 +1,28 @@
+# training/requirements-train.txt
+# ──────────────────────────────────────────────────────────────────
+# Additional dependencies needed for fine-tuning.
+# The base requirements.txt already covers flask, pillow, torch,
+# transformers, and torchvision.
+#
+# Install:
+#   pip install -r requirements.txt                  (if not done yet)
+#   pip install -r training/requirements-train.txt   (training extras)
+# ──────────────────────────────────────────────────────────────────
+
+# Hugging Face Datasets — provides the Dataset class used in train_model.py
+# Handles batched preprocessing and efficient data loading
+datasets==2.20.0
+
+# Hugging Face Evaluate — accuracy, precision, recall, F1 metrics
+evaluate==0.4.2
+
+# scikit-learn — used internally by evaluate for metric computation
+scikit-learn==1.5.0
+
+# TensorBoard — optional: visualise loss curves during training
+# View with:  tensorboard --logdir training/training_logs/
+tensorboard==2.17.0
+
+# accelerate — Hugging Face Trainer uses this for device management
+# Required by Trainer even on CPU-only setups
+accelerate==0.31.0

@@ -1,0 +1,110 @@
+Here is the detailed UI/UX design prompt adapted for a Light Theme. This palette focuses on high contrast, readability, and a trustworthy, clean SaaS aesthetic (similar to Stripe or Notion) while keeping the specialized forensic feel.
+
+Global Theme & Design System
+Aesthetic: Crisp, minimal, and highly professional. It should feel like a trusted enterprise security or modern data-analytics platform.
+
+Color Palette:
+
+Background: Off-white / Pure light gray (#F8FAFC).
+
+Surface/Cards: Pure White (#FFFFFF) with thin, clean borders (#E2E8F0).
+
+Text Colors: Deep Slate (#0F172A) for primary text, Muted Gray (#64748B) for secondary body text.
+
+Primary Accent: Royal Blue (#2563EB) for buttons, active navigation, and primary interactive elements.
+
+Alert/Status Colors (Light UI friendly):
+
+Authentic: Soft Emerald background (#D1FAE5) with Deep Green text (#065F46).
+
+Fake: Soft Rose background (#FEE2E2) with Deep Crimson text (#991B1B).
+
+Typography: Inter or SF Pro Display (clean, premium sans-serif). Monospace (JetBrains Mono or SF Mono) for system strings, timestamps, and confidence percentages.
+
+Layout Style: Clean white containers with soft, diffuse drop shadows (rgba(0, 0, 0, 0.05)) and distinct 12px rounded corners to give it a modern web application look.
+
+Page 1: Home / Landing Page
+Layout: Clean, centered hero section with plenty of white space.
+
+Navigation Bar: Top white bar with a subtle bottom border. Left-aligned logo (clean geometric shield or magnifying glass icon). Right-aligned links: "Home", "Scan Image", "Analytics", "History".
+
+Hero Section:
+
+Headline: Bold, heavy dark text: "Verify Digital Authenticity Instantly."
+
+Subheadline: Soft slate text: "Detect AI-generated imagery, deepfakes, and pixel manipulations with enterprise-grade machine learning models."
+
+Call to Action (CTA): A solid Royal Blue button with white text: "Upload Image to Scan."
+
+Feature Grid (Below Hero): Three columns featuring white cards. Icons should use thin, dark gray lines with light blue circular backdrops (#EFF6FF). Titles: "Pixel-Level Detection", "Metadata Auditing", "Tamper Mapping".
+
+Page 2: Upload & Scanning Interface
+Layout: Centered focus layout with a minimalist drop-zone.
+
+Upload Area:
+
+A large, rectangular drop zone with a light, dashed blue border (#93C5FD) and a very soft blue tint background (#F0F9FF).
+
+Inside the zone: A sleek blue upload icon, text reading "Drag and drop your image file here, or browse local files." Subtext: "Accepts PNG, JPG up to 10MB."
+
+Active Scanning State:
+
+The drop zone transforms into a white frame displaying a clear view of the selected image.
+
+A semi-transparent blue horizontal line sweeps vertically down the image repeatedly.
+
+A clean loading bar beneath the image fills up from 0% to 100% accompanied by step-by-step progress text: [1/3] Decompressing matrix... [2/3] Analyzing noise pattern....
+
+Page 3: Verification Report Page (The Result)
+Layout: Two-column split interface.
+
+Left Column (Media Preview):
+
+The analyzed image sits inside a clean white card.
+
+Directly underneath, a toggle switch labeled "Highlight Manipulated Regions" allows switching the image view into a color-mapped visual error mask (e.g., highlighting altered zones in red).
+
+Right Column (Forensic Diagnostics):
+
+Verdict Banner: A large pill-shaped header at the top of the column. If fake, a Rose container (#FEE2E2) with Crimson text saying ● AI-GENERATED / ALTERED. If real, an Emerald container (#D1FAE5) with Green text saying ✓ VERIFIED AUTHENTIC.
+
+Confidence Gauge: A thick, horizontal loading-style bar showing exact percentages (e.g., 94.2% Probability of Synthetic Origin) using a monospace font.
+
+Diagnostic Logs: A vertical timeline list with subtle gray connecting lines detailing the checks:
+
+GAN/Diffusion Signature: High likelihood of Midjourney/Stable Diffusion artifacts. (Red warning dot)
+
+EXIF Metadata Check: Stripped camera signatures detected. (Yellow alert dot)
+
+Color Spectrum Distribution: Normal. (Green success dot)
+
+Action Row: Secondary outline button: "Download Forensic Report (PDF)"; Primary solid button: "Scan Another File".
+
+Page 4: History & Dashboard
+Layout: Left sidebar navigation with a large, spacious data table on the right.
+
+Sidebar: Compact white column with light gray text links that turn Royal Blue on hover/active state.
+
+Top KPI Stats: Three side-by-side small white metrics cards:
+
+Total Images Scanned: 1,402
+
+Flagged Manipulations: 294
+
+Average Processing Time: 1.4s
+
+Scan History Data Table:
+
+Header Filter: A clean, rounded white input box with a magnifying glass icon for searching file names, next to a "Filter by Status" dropdown menu.
+
+Table Layout: Clean rows separated by thin horizontal rules (#F1F5F9).
+
+Thumbnail Column: Tiny, square image thumbnail with a 4px rounded corner.
+
+File Name Column: Bold text (e.g., proof_of_id_v2.png).
+
+Timestamp: Muted gray monospace text (2026-05-19 11:23).
+
+Status Badge: Compact, pill-shaped colored tags (Verified or Flagged).
+
+Action: A simple text link reading "Open Report" that turns underline on hover.
