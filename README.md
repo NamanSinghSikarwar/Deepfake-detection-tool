@@ -80,3 +80,12 @@ The app will be running at `http://localhost:5000`
 ---
 
 ## 📁 Project Structure
+
+Deepfake-Detection-tool/
+├── deepfake-detector-backend/
+│   ├── app.py              # Flask application
+│   ├── model_helper.py     # ML model inference
+│   ├── requirements.txt    # Python dependencies
+│   └── training/           # Model training scripts
+├── frontend/               # Web interface
+└── README.md
